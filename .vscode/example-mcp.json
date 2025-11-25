@@ -1,0 +1,17 @@
+{
+  "servers": {
+    "ecommerce_tools": {
+      "type": "stdio",
+      "command": "<Absolute path to your project>/.venv/bin/python",
+      "args": [
+        "<Absolute path to your project>/main.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      },
+      "dev": {
+        "watch": "**/*.py"
+      }
+    }
+  }
+}
